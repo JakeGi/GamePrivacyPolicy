@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PackSiege: Merge Defense</title>
+  <style>
+    :root {
+      --bg-page: #0d0e14;
+      --bg-surface: #141620;
+      --bg-raised: #1c1f2e;
+      --hairline: rgba(239, 239, 245, 0.10);
+      --hairline-strong: rgba(239, 239, 245, 0.18);
+      --text-primary: #efeff5;
+      --text-secondary: #a2a7bc;
+      --text-muted: #6e7389;
+      --accent-gold: #eab308;
+      --accent-jade: #34d399;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Noto Sans SC", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .brand h1 {
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+
+    .brand p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--bg-surface);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle button {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .lang-toggle button.active {
+      background: var(--bg-raised);
+      color: var(--text-primary);
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      background: var(--bg-surface);
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .meta-bar span strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    section {
+      background: var(--bg-surface);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent-jade);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      background: var(--bg-raised);
+      color: var(--text-primary);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--hairline);
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    [data-lang="zh"] {
+      display: none;
+    }
+
+    body.zh [data-lang="en"] {
+      display: none;
+    }
+
+    body.zh [data-lang="zh"] {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1 data-lang="en">Privacy Policy</h1>
+        <h1 data-lang="zh">隐私政策</h1>
+        <p>PackSiege: Merge Defense</p>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-zh" onclick="setLang('zh')">中文</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <main data-lang="en">
+      <div class="meta-bar">
+        <span><strong>Application:</strong> PackSiege: Merge Defense</span>
+        <span><strong>Package:</strong> <code>com.packsiege.mergedefense</code></span>
+        <span><strong>Effective Date:</strong> December 7, 2026</span>
+      </div>
+
+      <section>
+        <h2>1. Overview</h2>
+        <p>
+          PackSiege: Merge Defense ("the Game") is an offline-first single-player mobile game.
+          We respect your privacy and do not require account registration, login, or submission
+          of personal information such as your name, phone number, or email address to play.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>
+          Your game progress (gold, permanent talent levels, highest wave, unlocked difficulties,
+          milestone progress, language, and audio preferences) is stored strictly on your device
+          in local application storage. We do not upload or store your gameplay save data on our servers.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Third-Party Advertising (Unity Ads)</h2>
+        <p>
+          The Game integrates <strong>Unity Ads</strong> solely to provide optional rewarded video ads
+          (such as free shop rerolls, backpack cell unlocks, battle revives, bonus gold, and supply crates).
+          Watching ads is always optional and initiated by you.
+        </p>
+        <p>
+          To deliver ads, measure performance, and prevent fraud, Unity Ads may automatically collect
+          certain technical information from your device, including:
+        </p>
+        <ul>
+          <li>Device information (model, operating system version, screen size, language)</li>
+          <li>IP address and coarse approximate location (country/region level)</li>
+          <li>Advertising identifiers (such as Android Advertising ID) and ad interaction events</li>
+        </ul>
+        <p>
+          For full details on how Unity handles data and how to opt out, please review the
+          <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>.
+          You can also reset or limit ad personalization at any time in your Android system settings
+          (<em>Settings → Google → Ads</em>).
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Permissions</h2>
+        <p>
+          The Game only requests minimal standard network permissions required for Unity Ads to load
+          rewarded videos when you are online. We do not access your camera, microphone, contacts,
+          precise GPS location, or external photos/files.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy</h2>
+        <p>
+          We do not knowingly collect personally identifiable information from children under the age of 13
+          (or the applicable minimum age in your jurisdiction). If you believe a child has provided personal
+          information through a third-party service, please contact us so we can assist promptly.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Data Deletion</h2>
+        <p>
+          Because all gameplay progress is stored locally on your device, you can permanently delete
+          all game data at any time by clearing the app's storage in Android Settings or uninstalling
+          the Game.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Changes to This Policy &amp; Contact</h2>
+        <p>
+          We may update this Privacy Policy from time to time as the Game evolves. The latest version
+          will always be published on this page with an updated effective date.
+        </p>
+        <p>
+          If you have any questions about this Privacy Policy, please contact the developer via the
+          support contact listed on our TapTap store page or email
+          <a href="mailto:support@packsiege.game">support@packsiege.game</a>.
+        </p>
+      </section>
+    </main>
+
+    <!-- CHINESE VERSION -->
+    <main data-lang="zh">
+      <div class="meta-bar">
+        <span><strong>应用名称：</strong>PackSiege: Merge Defense</span>
+        <span><strong>包名：</strong><code>com.packsiege.mergedefense</code></span>
+        <span><strong>生效日期：</strong>2026 年 12 月 7 日</span>
+      </div>
+
+      <section>
+        <h2>1. 概述</h2>
+        <p>
+          《PackSiege: Merge Defense》（以下简称“本游戏”）是一款以单机体验为核心的移动游戏。
+          我们高度重视您的隐私，游玩本游戏无需注册账号、登录或向我们提供姓名、手机号、邮箱等个人身份信息。
+        </p>
+      </section>
+
+      <section>
+        <h2>2. 本地存储的数据</h2>
+        <p>
+          您的游戏进度（包括金币数量、永久天赋等级、最高波次、已解锁难度、里程碑任务进度、语言与音效偏好）
+          仅保存在您设备的本地应用存储目录中。我们不会将您的存档数据上传或存储至开发者服务器。
+        </p>
+      </section>
+
+      <section>
+        <h2>3. 第三方广告服务（Unity Ads）</h2>
+        <p>
+          本游戏集成了 <strong>Unity Ads</strong>，仅用于提供您主动触发的可选激励视频广告
+          （例如免费刷新商店、免费解锁背包格、战斗复活、双倍结算金币及战备补给箱）。是否观看广告完全由您自主决定。
+        </p>
+        <p>
+          为实现广告投放、效果统计与反作弊，Unity Ads 可能会自动收集以下设备技术信息：
+        </p>
+        <ul>
+          <li>设备基础信息（设备型号、操作系统版本、屏幕分辨率、系统语言）</li>
+          <li>IP 地址及粗略地理位置信息（国家/地区级别）</li>
+          <li>广告标识符（如 Android 广告 ID）及广告展示/点击交互事件</li>
+        </ul>
+        <p>
+          如需了解 Unity 如何处理数据及退出个性化广告的方法，请参阅
+          <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 官方隐私政策</a>。
+          您也可以随时在安卓设备系统设置中重置或关闭个性化广告（<em>设置 → Google → 广告</em>）。
+        </p>
+      </section>
+
+      <section>
+        <h2>4. 权限说明</h2>
+        <p>
+          本游戏仅使用基础网络访问权限以在联网状态下加载激励视频广告。
+          我们不会申请或访问您的相机、麦克风、通讯录、精准定位或相册/本地文件。
+        </p>
+      </section>
+
+      <section>
+        <h2>5. 儿童隐私保护</h2>
+        <p>
+          我们不会有意收集 13 周岁以下儿童（或您所在司法管辖区规定的相应年龄以下未成年人）的个人身份信息。
+          如您认为未成年人通过第三方服务提供了个人信息，请联系我们以便及时协助处理。
+        </p>
+      </section>
+
+      <section>
+        <h2>6. 数据删除</h2>
+        <p>
+          由于全部游戏存档均保存在您的设备本地，您随时可以通过安卓系统设置中的「清除应用数据」或直接卸载本游戏，
+          即可永久删除全部本地游戏数据。
+        </p>
+      </section>
+
+      <section>
+        <h2>7. 政策更新与联系我们</h2>
+        <p>
+          随着游戏版本迭代，我们可能会适时更新本隐私政策，最新版本将在本页面公布并更新生效日期。
+        </p>
+        <p>
+          如对本隐私政策有任何疑问，请通过 TapTap 商店页的开发者联系方式或发送邮件至
+          <a href="mailto:support@packsiege.game">support@packsiege.game</a> 与我们联系。
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>PackSiege: Merge Defense</span>
+      <span>com.packsiege.mergedefense</span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('zh', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) {
+      setLang('zh');
+    }
+  </script>
+</body>
+</html>

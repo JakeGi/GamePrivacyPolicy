@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — HexBlade</title>
+  <style>
+    :root {
+      --bg-page: #0b0716;
+      --bg-surface: #141024;
+      --hairline: rgba(239, 239, 245, 0.12);
+      --text-primary: #f4f1fa;
+      --text-secondary: #b4adc9;
+      --text-muted: #7d7596;
+      --accent-gold: #f5b935;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-page);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Noto Sans SC", sans-serif;
+      line-height: 1.65;
+      padding: 28px 18px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 20px; margin-bottom: 28px; border-bottom: 1px solid var(--hairline);
+    }
+    .brand h1 { font-size: 24px; color: var(--accent-gold); }
+    .brand p { font-size: 14px; color: var(--text-muted); margin-top: 4px; }
+    .lang-switch button {
+      background: var(--bg-surface); color: var(--text-secondary); border: 1px solid var(--hairline);
+      padding: 6px 14px; border-radius: 8px; cursor: pointer; margin-left: 6px;
+    }
+    .lang-switch button.active { border-color: var(--accent-gold); color: var(--accent-gold); }
+    section {
+      background: var(--bg-surface); border: 1px solid var(--hairline);
+      border-radius: 14px; padding: 20px 22px; margin-bottom: 16px;
+    }
+    h2 { font-size: 17px; color: var(--accent-gold); margin-bottom: 10px; }
+    p, li { font-size: 15px; color: var(--text-secondary); margin-bottom: 8px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent-gold); }
+    .zh-only { display: none; }
+    body.zh .en-only { display: none; }
+    body.zh .zh-only { display: block; }
+    footer { display: flex; justify-content: space-between; font-size: 13px; color: var(--text-muted); margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>HexBlade</h1>
+        <p>PixelRush Games · Last Updated: Dec 8, 2026</p>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-zh" onclick="setLang('zh')">中文</button>
+      </div>
+    </header>
+
+    <main class="en-only">
+      <section>
+        <h2>1. Overview</h2>
+        <p><strong>HexBlade</strong> (package: <code>com.hexblade.demonarena</code>) is an offline single-player dark-fantasy arena action roguelite developed by PixelRush Games. We do not require account registration and do not collect personal identity information such as your name, email, or phone number.</p>
+      </section>
+      <section>
+        <h2>2. Local Save Data</h2>
+        <p>Your Soul Crystals, permanent Soul Altar talents, best wave record, total kills, selected class, and audio/language settings are stored solely on your device in local app storage (<code>hexblade_save.json</code>).</p>
+      </section>
+      <section>
+        <h2>3. Third-Party Advertising (Unity Ads)</h2>
+        <p>HexBlade integrates <strong>Unity Ads</strong> strictly for optional, player-initiated rewarded video ads (such as Mythic Blade Trial, Take All 3 Blessings, Free Shop Reroll, Hero Revive, and 2x Crystal Settlement).</p>
+        <ul>
+          <li>Device metadata (model, OS version, screen size, language)</li>
+          <li>IP address and coarse country/region location</li>
+          <li>Advertising ID (e.g., Android AAID) and ad interaction events</li>
+        </ul>
+        <p>Review the <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a> or opt out anytime via Android <em>Settings → Google → Ads</em>.</p>
+      </section>
+      <section>
+        <h2>4. Permissions & Children</h2>
+        <p>Only standard network permissions (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) are used to fetch rewarded ads. We do not knowingly collect data from children under 13.</p>
+      </section>
+      <section>
+        <h2>5. Contact</h2>
+        <p>Questions? Contact us at <a href="mailto:support@pixelrush.games">support@pixelrush.games</a>.</p>
+      </section>
+    </main>
+
+    <main class="zh-only">
+      <section>
+        <h2>1. 概述</h2>
+        <p><strong>《HexBlade（六刃猎魔）》</strong>（包名：<code>com.hexblade.demonarena</code>）是一款由 PixelRush Games 开发的离线单机暗黑奇幻竞技场肉鸽游戏。本游戏无需注册账号，也不会收集您的姓名、手机号、邮箱等任何个人身份信息。</p>
+      </section>
+      <section>
+        <h2>2. 本地存档数据</h2>
+        <p>您的魔晶数量、魔晶祭坛永久天赋等级、最高波次记录、累计击杀与语言/音效偏好仅保存在您设备本地沙盒目录（<code>hexblade_save.json</code>），卸载游戏即可彻底清除。</p>
+      </section>
+      <section>
+        <h2>3. 第三方广告服务（Unity Ads）</h2>
+        <p>本游戏集成了 <strong>Unity Ads</strong>，仅用于提供完全由您主动点击触发的可选激励视频广告（如开局试用金色圣剑、升级三选一全拿、商店免费刷新、战败复活及结算双倍魔晶）。</p>
+        <ul>
+          <li>设备基础技术信息（型号、系统版本、分辨率、语言）</li>
+          <li>IP 地址及国家/地区级粗略位置</li>
+          <li>Android 广告标识符（AAID）及广告展示与完成事件</li>
+        </ul>
+        <p>详情请参阅 <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity 官方隐私政策</a>，您也可在系统设置 <em>设置 → Google → 广告</em> 中重置或关闭个性化广告。</p>
+      </section>
+      <section>
+        <h2>4. 权限说明与未成年人保护</h2>
+        <p>本游戏仅使用基础网络权限加载激励视频广告，绝不申请相机、通讯录、定位或本地文件权限，也不会主动收集 13 周岁以下儿童的个人信息。</p>
+      </section>
+      <section>
+        <h2>5. 联系我们</h2>
+        <p>如有隐私相关疑问，请联系：<a href="mailto:support@pixelrush.games">support@pixelrush.games</a>。</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>HexBlade · PixelRush Games</span>
+      <span>com.hexblade.demonarena</span>
+    </footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('zh', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) setLang('zh');
+  </script>
+</body>
+</html>

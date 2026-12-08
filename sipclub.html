@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SipClub: Party Games</title>
+  <style>
+    body { background: #140d0b; color: #f5ede2; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif; line-height: 1.65; margin: 0; padding: 28px 16px 64px; }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(245,237,226,0.12); padding-bottom: 18px; margin-bottom: 24px; }
+    h1 { font-size: 24px; margin: 0; color: #fde047; }
+    .btn { background: #2b211d; color: #f5ede2; border: 1px solid rgba(245,237,226,0.2); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+    section { background: #1e1714; border: 1px solid rgba(245,237,226,0.1); border-radius: 14px; padding: 20px 22px; margin-bottom: 14px; }
+    h2 { font-size: 18px; margin: 0 0 8px; color: #f5ede2; }
+    p { font-size: 15px; color: #c7b8a8; margin: 0 0 8px; }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 data-lang="en">Privacy Policy — SipClub</h1>
+        <h1 data-lang="zh">隐私政策 — SipClub 微醺酒桌</h1>
+      </div>
+      <button class="btn" onclick="document.body.classList.toggle('zh')">EN / 中文</button>
+    </header>
+    <main data-lang="en">
+      <section><h2>1. Zero Personal Data Collection</h2><p>SipClub: Party Games (<code>com.sipclub.partygames</code>) is a 100% offline local party game app. We do not collect, transmit, or share any personal information, account data, location, or analytics.</p></section>
+      <section><h2>2. Device Sensors &amp; Permissions</h2><p>The Liar's Dice game uses your device's built-in accelerometer solely on-device to detect shaking. No sensor data leaves your phone. We do not request camera, microphone, contacts, or storage permissions.</p></section>
+      <section><h2>3. Age Notice</h2><p>This app is intended for adult social entertainment (18+ / legal drinking age in your jurisdiction). Please enjoy responsibly.</p></section>
+    </main>
+    <main data-lang="zh">
+      <section><h2>1. 不收集任何个人数据</h2><p>《SipClub 微醺酒桌》（<code>com.sipclub.partygames</code>）是一款纯本地单机聚会小游戏。我们不会收集、上传或共享您的任何个人身份信息、账号数据或行为日志。</p></section>
+      <section><h2>2. 传感器与权限说明</h2><p>「摇摇大话骰」仅在设备本地读取加速度传感器以检测摇晃动作，数据不会离开您的手机。本应用不申请相机、麦克风、通讯录或相册权限。</p></section>
+      <section><h2>3. 适龄提示</h2><p>本应用适用于成年人聚会娱乐，请理性饮酒，酒后切勿驾车。</p></section>
+    </main>
+  </div>
+  <script>if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) document.body.classList.add('zh');</script>
+</body>
+</html>
